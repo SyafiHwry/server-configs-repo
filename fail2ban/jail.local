@@ -1,0 +1,36 @@
+[DEFAULT]
+bantime  = 10m
+findtime = 10m
+maxretry = 5
+ignoreip = 127.0.0.1/8 ::1
+
+[sshd]
+enabled  = true
+port     = 22
+backend  = systemd
+maxretry = 3
+bantime  = 15m
+
+[vsftpd]
+enabled  = true
+port     = ftp,ftp-data,ftps,ftps-data
+logpath  = /var/log/vsftpd.log
+maxretry = 5
+
+[postfix]
+enabled  = true
+port     = smtp,465,submission
+backend  = systemd
+maxretry = 5
+
+[dovecot]
+enabled  = true
+port     = imap,imaps
+backend  = systemd
+maxretry = 5
+
+[apache-auth]
+enabled  = true
+port     = http,https
+logpath  = /var/log/apache2/*error.log
+maxretry = 5

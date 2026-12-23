@@ -1,0 +1,5 @@
+zone "taskmate.local" {
+	type master;
+	file "/etc/bind/db.taskmate.local";
+};
+

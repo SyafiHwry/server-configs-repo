@@ -1,0 +1,26 @@
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                   # SSH
+53/tcp                     ALLOW IN    Anywhere                   # DNS TCP (BIND9)
+53/udp                     ALLOW IN    Anywhere                   # DNS UDP (BIND9)
+80/tcp                     ALLOW IN    Anywhere                   # HTTP (Apache2)
+21/tcp                     ALLOW IN    Anywhere                   # FTP Control (vsftpd)
+40000:40100/tcp            ALLOW IN    Anywhere                   # FTP Passive Ports (vsftpd)
+25/tcp                     ALLOW IN    Anywhere                   # SMTP (Postfix)
+143/tcp                    ALLOW IN    Anywhere                   # IMAP (Dovecot)
+993/tcp                    ALLOW IN    Anywhere                   # IMAPS (Dovecot)
+22/tcp (v6)                ALLOW IN    Anywhere (v6)              # SSH
+53/tcp (v6)                ALLOW IN    Anywhere (v6)              # DNS TCP (BIND9)
+53/udp (v6)                ALLOW IN    Anywhere (v6)              # DNS UDP (BIND9)
+80/tcp (v6)                ALLOW IN    Anywhere (v6)              # HTTP (Apache2)
+21/tcp (v6)                ALLOW IN    Anywhere (v6)              # FTP Control (vsftpd)
+40000:40100/tcp (v6)       ALLOW IN    Anywhere (v6)              # FTP Passive Ports (vsftpd)
+25/tcp (v6)                ALLOW IN    Anywhere (v6)              # SMTP (Postfix)
+143/tcp (v6)               ALLOW IN    Anywhere (v6)              # IMAP (Dovecot)
+993/tcp (v6)               ALLOW IN    Anywhere (v6)              # IMAPS (Dovecot)
+
