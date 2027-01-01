@@ -9,7 +9,6 @@ Dokumentasi dan repositori konfigurasi server (seluruh kredensial telah **disama
 | Nama | Muhammad Syafi Al Hawariy |
 | NIM | `A11.2025.16507` |
 | Kelas | `A11.4302` |
-| Dosen | Adhitya Nugraha, S.Kom, M.CS |
 | Sistem Operasi Server | Ubuntu Server 26.04.1 LTS (VirtualBox) |
 | Hostname | `sisop` |
 | IP Host-Only VM (`enp0s8`) | `192.168.165.7/24` |
